@@ -1,0 +1,13 @@
+Month,Revenue,Orders,Profit,Product Category
+January,150000,120,30000,Electronics
+February,180000,140,40000,Clothing
+March,200000,160,45000,Food
+April,170000,130,35000,Electronics
+May,220000,180,50000,Clothing
+June,250000,200,60000,Food
+July,230000,190,55000,Electronics
+August,280000,220,70000,Clothing
+September,260000,210,65000,Food
+October,300000,250,80000,Electronics
+November,320000,270,90000,Clothing
+December,350000,300,100000,Food
