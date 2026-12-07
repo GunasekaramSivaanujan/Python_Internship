@@ -1,0 +1,20 @@
+CUSTOMER CHURN - EDA REPORT
+============================
+
+Total Customers: 7043
+Total Churned Customers: 1869
+Overall Churn Rate: 26.54%
+Average Tenure: 32.37 months
+Average Monthly Charges: 64.76
+
+CHURN RATE BY CONTRACT
+Contract
+Month-to-month    0.427097
+One year          0.112695
+Two year          0.028319
+
+CHURN RATE BY INTERNET SERVICE
+InternetService
+DSL            0.189591
+Fiber optic    0.418928
+No             0.074050
